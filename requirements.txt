@@ -1,0 +1,12 @@
+pandas>=2.2
+numpy
+pyarrow
+openpyxl
+requests
+lightgbm>=4.3
+shap>=0.45
+matplotlib
+nbformat
+nbconvert
+ipykernel
+weasyprint
