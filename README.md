@@ -2,7 +2,7 @@
 
 > 서울 따릉이 이용정보 9,920만 건과 기상청 시간 날씨로 **대여소 × 시간 단위 대여 수요**를 예측하고(LightGBM), 모델이 무엇을 보고 예측했는지 SHAP으로 풀어 본 개인 프로젝트
 
-**바로 보기:** [요약 PDF](따릉이_수요예측_분석_포트폴리오.pdf) · [분석 노트북](ddareungi_demand.ipynb) · [웹 페이지 코드](page/index.html) · [변수 만들기 코드](scripts/build_features.py)
+**바로 보기:** [분석 노트북](ddareungi_demand.ipynb) · [웹 페이지 코드](page/index.html) · [변수 만들기 코드](scripts/build_features.py)
 
 | 데이터 | 범위 | 도구 | 역할 |
 |---|---|---|---|
@@ -90,17 +90,15 @@ python scripts/collect_weather.py               # → data/weather_hourly.parque
 # 대여소 정보 xlsx(OA-13252, 2026.6 기준)를 data/stations_2606.xlsx로 저장
 python scripts/build_features.py                # → data/panel.parquet (5,804만 행, 메모리 약 10GB)
 python scripts/build_notebook.py && jupyter nbconvert --to notebook --execute --inplace ddareungi_demand.ipynb
-python scripts/make_pdf.py
 ```
 
 ## 폴더 구조
 ```
 ├── ddareungi_demand.ipynb / .html   분석 노트북
-├── 따릉이_수요예측_분석_포트폴리오.pdf
 ├── page/index.html                  웹 페이지
 ├── figures/                         차트 7개
 ├── portfolio_data/                  집계 결과(CSV, stats.json)
-├── scripts/                         수집·변수 만들기·노트북 생성·PDF 코드
+├── scripts/                         수집·변수 만들기·노트북 생성 코드
 └── docs/analysis_plan.md            분석 설계
 ```
 

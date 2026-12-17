@@ -9,4 +9,3 @@ matplotlib
 nbformat
 nbconvert
 ipykernel
-weasyprint
